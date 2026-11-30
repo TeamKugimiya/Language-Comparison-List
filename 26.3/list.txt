@@ -30158,7 +30158,7 @@ Running out of disk space while in game can lead to your world being damaged.
 
 翻譯鍵：<subtitles.entity.arrow.shoot>
 原始英文：Arrow fired
-繁體中文：射出箭矢
+繁體中文：弓發射
 
 翻譯鍵：<subtitles.entity.axolotl.attack>
 原始英文：Axolotl attacks
@@ -31082,23 +31082,23 @@ Running out of disk space while in game can lead to your world being damaged.
 
 翻譯鍵：<subtitles.entity.generic.burn>
 原始英文：Burning
-繁體中文：燃燒
+繁體中文：物體燃燒
 
 翻譯鍵：<subtitles.entity.generic.death>
 原始英文：Dying
-繁體中文：死亡
+繁體中文：物體死亡
 
 翻譯鍵：<subtitles.entity.generic.drink>
 原始英文：Sipping
-繁體中文：飲用聲
+繁體中文：物體飲用
 
 翻譯鍵：<subtitles.entity.generic.eat>
 原始英文：Eating
-繁體中文：進食
+繁體中文：物體進食
 
 翻譯鍵：<subtitles.entity.generic.explode>
 原始英文：Explosion
-繁體中文：爆炸聲
+繁體中文：物體爆炸
 
 翻譯鍵：<subtitles.entity.generic.extinguish_fire>
 原始英文：Fire extinguishes
@@ -31114,11 +31114,11 @@ Running out of disk space while in game can lead to your world being damaged.
 
 翻譯鍵：<subtitles.entity.generic.splash>
 原始英文：Splashing
-繁體中文：濺水聲
+繁體中文：物體濺起水花
 
 翻譯鍵：<subtitles.entity.generic.swim>
 原始英文：Swimming
-繁體中文：游泳
+繁體中文：物體游泳
 
 翻譯鍵：<subtitles.entity.generic.wind_burst>
 原始英文：Wind Charge bursts
