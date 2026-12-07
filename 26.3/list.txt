@@ -20428,7 +20428,7 @@ If they don't update, restart the game.
 
 翻譯鍵：<item.minecraft.smithing_template.ingredients>
 原始英文：Ingredients:
-繁體中文：原物料：
+繁體中文：原料：
 
 翻譯鍵：<item.minecraft.smithing_template.netherite_upgrade.additions_slot_description>
 原始英文：Add Netherite Ingot
@@ -21172,7 +21172,7 @@ If they don't update, restart the game.
 
 翻譯鍵：<itemGroup.ingredients>
 原始英文：Ingredients
-繁體中文：原物料
+繁體中文：原料
 
 翻譯鍵：<itemGroup.inventory>
 原始英文：Survival Inventory
